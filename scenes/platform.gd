@@ -76,7 +76,7 @@ func _draw() -> void:
 	var dir := Vector2.RIGHT if MovementAxis == MOVEMENT_AXIS.Horizontal else Vector2.DOWN
 	var start := -dir * (MaxDistance + (texture_size * (SegmentCount if MovementAxis == MOVEMENT_AXIS.Horizontal else 1)) / 2)
 	var end := dir * (MaxDistance + (texture_size * (SegmentCount if MovementAxis == MOVEMENT_AXIS.Horizontal else 1)) / 2)
-	var color := Color.YELLOW
+	var color := Color.MAGENTA
 	var cap := dir.orthogonal() * 10.0
 	
 	draw_line(start, end, color, 2.0)

@@ -5,7 +5,7 @@
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_0ycap"]
 radius = 33.0
-height = 98.0
+height = 92.0
 
 [node name="Player" type="CharacterBody2D" unique_id=1577473326 groups=["player"]]
 script = ExtResource("1_g2els")
