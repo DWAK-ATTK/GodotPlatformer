@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://dtskcmvl3b76g"]
+
+[ext_resource type="Texture2D" uid="uid://bxmjhf4t4570r" path="res://sprites/characters/character_purple_front.png" id="1_3vyb7"]
+[ext_resource type="Script" uid="uid://dkr7ekr3axjn0" path="res://scenes/player.gd" id="1_g2els"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_0ycap"]
+radius = 33.0
+height = 98.0
+
+[node name="Player" type="CharacterBody2D" unique_id=1577473326 groups=["player"]]
+script = ExtResource("1_g2els")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1878514730]
+texture = ExtResource("1_3vyb7")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=421943667]
+position = Vector2(0, 17)
+shape = SubResource("CapsuleShape2D_0ycap")

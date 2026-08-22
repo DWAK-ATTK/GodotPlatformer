@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://jjyp4gpom2no"]
+
+[ext_resource type="Texture2D" uid="uid://cwf2r1iyapovn" path="res://sprites/door_closed.png" id="1_uvdjg"]
+[ext_resource type="Texture2D" uid="uid://bg30ctrkkjkjf" path="res://sprites/door_closed_top.png" id="2_83dcw"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_0ycap"]
+
+[node name="Door" type="Area2D" unique_id=191979862]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1110440695]
+shape = SubResource("RectangleShape2D_0ycap")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1684303584]
+texture = ExtResource("1_uvdjg")
+
+[node name="Sprite2D2" type="Sprite2D" parent="." unique_id=286024536]
+position = Vector2(0, -64)
+texture = ExtResource("2_83dcw")

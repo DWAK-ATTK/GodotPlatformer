@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://demb82roaodk7"]
+
+[ext_resource type="Script" uid="uid://cw6vjsek04kxl" path="res://scenes/death_ground.gd" id="1_isfir"]
+
+[node name="DeathGround" type="AnimatableBody2D" unique_id=515581144]
+script = ExtResource("1_isfir")

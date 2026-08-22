@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://xbc6t8rscohw"]
+
+[ext_resource type="Texture2D" uid="uid://dp2plvfafrx07" path="res://sprites/lock_blue.png" id="1_60jus"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_0ycap"]
+size = Vector2(63, 63)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_t2shm"]
+size = Vector2(81, 69)
+
+[node name="Lock" type="StaticBody2D" unique_id=795680333]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=600897706]
+texture = ExtResource("1_60jus")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1919399342]
+position = Vector2(0.5, 0.5)
+shape = SubResource("RectangleShape2D_0ycap")
+
+[node name="KeyDetector" type="Area2D" parent="." unique_id=363508469]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="KeyDetector" unique_id=395674574]
+position = Vector2(0.5, -4.5)
+shape = SubResource("RectangleShape2D_t2shm")
