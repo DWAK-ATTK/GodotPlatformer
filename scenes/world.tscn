@@ -5,7 +5,7 @@
 
 [node name="World" type="Node2D" unique_id=1369117474]
 
+[node name="Level001" parent="." unique_id=284287857 instance=ExtResource("2_rwgxs")]
+
 [node name="Player" parent="." unique_id=1577473326 instance=ExtResource("3_4wyf3")]
 position = Vector2(98, 243)
-
-[node name="Level001" parent="." unique_id=284287857 instance=ExtResource("2_rwgxs")]

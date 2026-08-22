@@ -1,11 +1,30 @@
 [gd_scene format=3 uid="uid://cuppatsjiors1"]
 
 [ext_resource type="PackedScene" uid="uid://cxrv7s2dudh51" path="res://scenes/ground.tscn" id="1_sh5h1"]
+[ext_resource type="Texture2D" uid="uid://d3s3tjeon287b" path="res://sprites/mushroom_brown.png" id="1_uudpk"]
+[ext_resource type="Texture2D" uid="uid://bb1kke2vdu4se" path="res://sprites/mushroom_red.png" id="2_8c4gl"]
 [ext_resource type="PackedScene" uid="uid://dafcqx43yge0b" path="res://scenes/platform.tscn" id="2_sicqx"]
+[ext_resource type="Texture2D" uid="uid://d30xmt0sdwvkc" path="res://sprites/bush.png" id="3_c0shk"]
 [ext_resource type="PackedScene" uid="uid://xbc6t8rscohw" path="res://scenes/lock.tscn" id="3_w2t2s"]
 [ext_resource type="PackedScene" uid="uid://ck4c2rw66mwcn" path="res://scenes/key.tscn" id="4_uudpk"]
 [ext_resource type="PackedScene" uid="uid://jjyp4gpom2no" path="res://scenes/door.tscn" id="5_8c4gl"]
 [ext_resource type="PackedScene" uid="uid://demb82roaodk7" path="res://scenes/DeathGround.tscn" id="6_c0shk"]
+[ext_resource type="Texture2D" uid="uid://dq26lp7fmx4lc" path="res://sprites/flag_blue_a.png" id="10_c0shk"]
+[ext_resource type="Texture2D" uid="uid://4d76piq0j4k4" path="res://sprites/flag_blue_b.png" id="11_nqy8v"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_t2shm"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("10_c0shk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_nqy8v")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 3.0
+}]
 
 [node name="Level001" type="Node2D" unique_id=284287857]
 
@@ -14,17 +33,21 @@ position = Vector2(104, 347)
 TerrainType = 1
 
 [node name="Platform" parent="." unique_id=543144144 instance=ExtResource("2_sicqx")]
-position = Vector2(499, 348)
+z_index = 4096
+z_as_relative = false
+position = Vector2(513, 347)
 Speed = 200.0
 MaxDistance = 125.0
 Paused = false
 SegmentCount = 5
 
 [node name="Platform2" parent="." unique_id=1712121207 instance=ExtResource("2_sicqx")]
+z_index = 4096
+z_as_relative = false
 position = Vector2(1258, 427)
 MovementAxis = 1
-Speed = 125.0
-MaxDistance = 125.0
+Speed = 60.0
+MaxDistance = 80.0
 Paused = false
 
 [node name="Ground2" parent="." unique_id=1801367303 instance=ExtResource("1_sh5h1")]
@@ -52,3 +75,24 @@ position = Vector2(964, 1044)
 SegmentCount = 50
 TerrainType = 2
 IsDeath = true
+
+[node name="decorations" type="Node2D" parent="." unique_id=1684165826]
+position = Vector2(0, 271)
+
+[node name="Sprite2D" type="Sprite2D" parent="decorations" unique_id=1550161968]
+position = Vector2(28, 13)
+texture = ExtResource("1_uudpk")
+
+[node name="Sprite2D3" type="Sprite2D" parent="decorations" unique_id=1990809908]
+position = Vector2(921, 13)
+texture = ExtResource("3_c0shk")
+
+[node name="Sprite2D2" type="Sprite2D" parent="decorations/Sprite2D3" unique_id=1688921878]
+position = Vector2(-26, 0)
+texture = ExtResource("2_8c4gl")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1004267804]
+position = Vector2(1877, 396)
+sprite_frames = SubResource("SpriteFrames_t2shm")
+autoplay = "default"
+frame_progress = 0.071840174
