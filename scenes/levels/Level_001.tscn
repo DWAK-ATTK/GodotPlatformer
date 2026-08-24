@@ -4,7 +4,7 @@
 [ext_resource type="PackedScene" uid="uid://cxrv7s2dudh51" path="res://scenes/ground.tscn" id="1_sh5h1"]
 [ext_resource type="Texture2D" uid="uid://d3s3tjeon287b" path="res://sprites/mushroom_brown.png" id="1_uudpk"]
 [ext_resource type="Texture2D" uid="uid://bb1kke2vdu4se" path="res://sprites/mushroom_red.png" id="2_8c4gl"]
-[ext_resource type="PackedScene" uid="uid://dafcqx43yge0b" path="res://scenes/platform.tscn" id="2_sicqx"]
+[ext_resource type="PackedScene" uid="uid://dafcqx43yge0b" path="res://scenes/moving_platform.tscn" id="2_sicqx"]
 [ext_resource type="Texture2D" uid="uid://crvkjj0a4vbvf" path="res://sprites/backgrounds/background_fade_mushrooms.png" id="3_0m88f"]
 [ext_resource type="Texture2D" uid="uid://d30xmt0sdwvkc" path="res://sprites/bush.png" id="3_c0shk"]
 [ext_resource type="PackedScene" uid="uid://xbc6t8rscohw" path="res://scenes/lock.tscn" id="3_w2t2s"]
@@ -31,6 +31,7 @@ animations = [{
 }]
 
 [node name="Level001" type="Node2D" unique_id=284287857]
+metadata/LevelName = "Intro to Moving Platforms"
 
 [node name="Background" type="Node2D" parent="." unique_id=1716120021]
 
@@ -62,36 +63,33 @@ region_rect = Rect2(0, 0, 3000, 256)
 
 [node name="Ground" parent="." unique_id=1052373497 instance=ExtResource("1_sh5h1")]
 position = Vector2(104, 347)
+SegmentCount = 1
 TerrainType = 1
 
 [node name="Platform" parent="." unique_id=543144144 instance=ExtResource("2_sicqx")]
-z_index = 4096
-z_as_relative = false
-position = Vector2(513, 347)
+position = Vector2(527, 346)
+IsMovable = true
 Speed = 200.0
 MaxDistance = 125.0
-Paused = false
-SegmentCount = 5
 
 [node name="Platform2" parent="." unique_id=1712121207 instance=ExtResource("2_sicqx")]
-z_index = 4096
-z_as_relative = false
-position = Vector2(1258, 432)
+position = Vector2(1222, 425)
+IsMovable = true
 MovementAxis = 1
 Speed = 60.0
 MaxDistance = 82.0
-Paused = false
+SegmentCount = 1
 
 [node name="Ground2" parent="." unique_id=1801367303 instance=ExtResource("1_sh5h1")]
-position = Vector2(989, 348)
-SegmentCount = 5
+position = Vector2(970, 349)
+SegmentCount = 2
 
 [node name="Ground4" parent="." unique_id=1885694842 instance=ExtResource("1_sh5h1")]
-position = Vector2(1473, 514)
+position = Vector2(1443, 510)
+SegmentCount = 1
 
 [node name="Ground5" parent="." unique_id=1937183367 instance=ExtResource("1_sh5h1")]
 position = Vector2(1740, 586)
-SegmentCount = 5
 
 [node name="Lock" parent="." unique_id=795680333 instance=ExtResource("3_w2t2s")]
 position = Vector2(1780, 506)

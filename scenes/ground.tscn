@@ -3,4 +3,5 @@
 [ext_resource type="Script" uid="uid://du7tll0cri1pp" path="res://scenes/ground.gd" id="1_pybca"]
 
 [node name="Ground" type="AnimatableBody2D" unique_id=1052373497]
+collision_layer = 512
 script = ExtResource("1_pybca")

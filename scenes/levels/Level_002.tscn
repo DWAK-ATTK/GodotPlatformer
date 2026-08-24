@@ -1,0 +1,131 @@
+[gd_scene format=3 uid="uid://djvqje4lcgdb5"]
+
+[ext_resource type="Texture2D" uid="uid://58jgbov0b0t1" path="res://sprites/backgrounds/background_solid_cloud.png" id="1_nn8rn"]
+[ext_resource type="Texture2D" uid="uid://bn8e6202h0ot2" path="res://sprites/backgrounds/background_clouds.png" id="2_s2cyc"]
+[ext_resource type="Texture2D" uid="uid://crvkjj0a4vbvf" path="res://sprites/backgrounds/background_fade_mushrooms.png" id="3_fmnof"]
+[ext_resource type="Texture2D" uid="uid://c5d0y45e5d331" path="res://sprites/backgrounds/background_color_hills_b.png" id="4_ddvpr"]
+[ext_resource type="PackedScene" uid="uid://cxrv7s2dudh51" path="res://scenes/ground.tscn" id="5_8udvh"]
+[ext_resource type="PackedScene" uid="uid://xbc6t8rscohw" path="res://scenes/lock.tscn" id="7_2f2xh"]
+[ext_resource type="PackedScene" uid="uid://ck4c2rw66mwcn" path="res://scenes/key.tscn" id="8_h0u6h"]
+[ext_resource type="PackedScene" uid="uid://jjyp4gpom2no" path="res://scenes/door.tscn" id="9_uakb8"]
+[ext_resource type="PackedScene" uid="uid://demb82roaodk7" path="res://scenes/DeathGround.tscn" id="10_2e2la"]
+[ext_resource type="Texture2D" uid="uid://d3s3tjeon287b" path="res://sprites/mushroom_brown.png" id="11_sd4lf"]
+[ext_resource type="Texture2D" uid="uid://d30xmt0sdwvkc" path="res://sprites/bush.png" id="12_wuxdh"]
+[ext_resource type="PackedScene" uid="uid://dafcqx43yge0b" path="res://scenes/moving_platform.tscn" id="13_tav1u"]
+[ext_resource type="Texture2D" uid="uid://dq26lp7fmx4lc" path="res://sprites/flag_blue_a.png" id="14_ry1d4"]
+[ext_resource type="Texture2D" uid="uid://4d76piq0j4k4" path="res://sprites/flag_blue_b.png" id="15_p3fuy"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_t2shm"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("14_ry1d4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_p3fuy")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 3.0
+}]
+
+[node name="Level002" type="Node2D" unique_id=284287857]
+
+[node name="Background" type="Node2D" parent="." unique_id=1716120021]
+
+[node name="Sprite2D4" type="Sprite2D" parent="Background" unique_id=1875137147]
+position = Vector2(1033, 361)
+scale = Vector2(10.484375, 1.9140625)
+texture = ExtResource("1_nn8rn")
+
+[node name="Sprite2D" type="Sprite2D" parent="Background" unique_id=333360473]
+texture_repeat = 2
+position = Vector2(933, 119)
+texture = ExtResource("2_s2cyc")
+region_enabled = true
+region_rect = Rect2(0, 0, 4096, 256)
+
+[node name="Sprite2D2" type="Sprite2D" parent="Background" unique_id=1462738939]
+texture_repeat = 2
+position = Vector2(980, 711)
+texture = ExtResource("3_fmnof")
+region_enabled = true
+region_rect = Rect2(0, 0, 3000, 256)
+
+[node name="Sprite2D5" type="Sprite2D" parent="Background" unique_id=1030705928]
+texture_repeat = 2
+position = Vector2(924, 912)
+texture = ExtResource("4_ddvpr")
+region_enabled = true
+region_rect = Rect2(0, 0, 3000, 256)
+
+[node name="Ground" parent="." unique_id=1052373497 instance=ExtResource("5_8udvh")]
+position = Vector2(104, 347)
+SegmentCount = 1
+TerrainType = 1
+
+[node name="Ground5" parent="." unique_id=1937183367 instance=ExtResource("5_8udvh")]
+position = Vector2(1749, 350)
+TerrainType = 1
+
+[node name="Key" parent="." unique_id=1107000394 instance=ExtResource("8_h0u6h")]
+position = Vector2(1224, 254)
+
+[node name="Door" parent="." unique_id=191979862 instance=ExtResource("9_uakb8")]
+position = Vector2(1851, 286)
+
+[node name="Lock" parent="." unique_id=795680333 instance=ExtResource("7_2f2xh")]
+position = Vector2(1851, 279)
+
+[node name="DeathGround" parent="." unique_id=515581144 instance=ExtResource("10_2e2la")]
+position = Vector2(964, 1044)
+SegmentCount = 50
+TerrainType = 2
+IsDeath = true
+
+[node name="decorations" type="Node2D" parent="." unique_id=1684165826]
+position = Vector2(0, 271)
+
+[node name="Sprite2D" type="Sprite2D" parent="decorations" unique_id=1550161968]
+position = Vector2(28, 13)
+texture = ExtResource("11_sd4lf")
+
+[node name="Sprite2D2" type="Sprite2D" parent="decorations" unique_id=1886981762]
+position = Vector2(1640, 15)
+texture = ExtResource("12_wuxdh")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1004267804]
+position = Vector2(1873, 160)
+sprite_frames = SubResource("SpriteFrames_t2shm")
+autoplay = "default"
+frame_progress = 0.37221012
+
+[node name="MovingPlatform" parent="." unique_id=543144144 instance=ExtResource("13_tav1u")]
+position = Vector2(351, 347)
+IsFallable = true
+SegmentCount = 1
+
+[node name="MovingPlatform3" parent="." unique_id=1520817726 instance=ExtResource("13_tav1u")]
+position = Vector2(982, 349)
+IsFallable = true
+SegmentCount = 1
+
+[node name="MovingPlatform4" parent="." unique_id=860337169 instance=ExtResource("13_tav1u")]
+position = Vector2(1225, 351)
+IsFallable = true
+FallingDelay = 0.2
+SegmentCount = 1
+
+[node name="MovingPlatform5" parent="." unique_id=1467272421 instance=ExtResource("13_tav1u")]
+position = Vector2(1466, 353)
+IsFallable = true
+FallingDelay = 0.2
+SegmentCount = 1
+
+[node name="MovingPlatform2" parent="." unique_id=1146285196 instance=ExtResource("13_tav1u")]
+position = Vector2(666, 348)
+IsMovable = true
+IsFallable = true
+Speed = 150.0
+MaxDistance = 85.0
+SegmentCount = 1

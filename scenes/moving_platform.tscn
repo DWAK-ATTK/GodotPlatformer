@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://dafcqx43yge0b"]
+
+[ext_resource type="Script" uid="uid://3bprwege32d7" path="res://scenes/moving_platform.gd" id="1_ba0x2"]
+
+[node name="MovingPlatform" type="AnimatableBody2D" unique_id=543144144]
+z_index = 4096
+z_as_relative = false
+collision_layer = 512
+script = ExtResource("1_ba0x2")
